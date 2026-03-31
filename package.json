@@ -1,0 +1,25 @@
+{
+  "name": "visionpath-lms",
+  "version": "1.0.0",
+  "description": "AI-powered Learning Management System",
+  "main": "server/server.js",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "build-client": "cd client && npm run build",
+    "start": "cd server && node server.js",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "npm run server --prefix server & npm run client --prefix client",
+    "build": "npm run build-client"
+  },
+  "keywords": [
+    "LMS",
+    "AI",
+    "React",
+    "Node",
+    "Express",
+    "MongoDB"
+  ],
+  "author": "",
+  "license": "MIT"
+}
